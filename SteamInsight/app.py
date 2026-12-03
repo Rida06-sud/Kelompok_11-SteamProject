@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 # =========================================================
-# 1. KONFIGURASI APLIKASI
+# KONFIGURASI APLIKASI
 # =========================================================
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -27,7 +27,7 @@ st.set_page_config(
 init_database()
 
 # =========================================================
-# 2. SESSION STATE
+# SESSION STATE
 # =========================================================
 
 if "logged_in" not in st.session_state:
@@ -40,7 +40,7 @@ if "page" not in st.session_state:
     st.session_state.page = "Overview"
 
 # =========================================================
-# 3. PALET WARNA
+# PALET WARNA
 # =========================================================
 
 C = {
@@ -59,7 +59,7 @@ C = {
 }
 
 # =========================================================
-# 4. CUSTOM CSS
+# CUSTOM CSS
 # =========================================================
 
 st.markdown(textwrap.dedent(f"""
@@ -251,7 +251,7 @@ hr {{
 """), unsafe_allow_html=True)
 
 # =========================================================
-# 5. AUTHENTICATION
+# AUTHENTICATION
 # =========================================================
 
 def hash_password(password):
@@ -309,7 +309,7 @@ def check_login(username, password):
         conn.close()
 
 # =========================================================
-# 6. LOAD & PREPARE DATA
+# LOAD & PREPARE DATA
 # =========================================================
 
 def standardize_columns(games_df, reviews_df):
@@ -401,7 +401,7 @@ def load_data():
 games, reviews = load_data()
 
 # =========================================================
-# 7. HELPER FUNCTIONS
+# HELPER FUNCTIONS
 # =========================================================
 
 def format_number(number):
@@ -485,7 +485,7 @@ def get_sentiment_counts(df):
     return result
 
 # =========================================================
-# 8. LOGIN PAGE
+# LOGIN PAGE
 # =========================================================
 
 def login_page():
@@ -554,7 +554,7 @@ def login_page():
     """), unsafe_allow_html=True)
 
 # =========================================================
-# 9. SIDEBAR
+# SIDEBAR
 # =========================================================
 
 def sidebar():
@@ -619,7 +619,7 @@ def sidebar():
             st.rerun()
 
 # =========================================================
-# 10. OVERVIEW PAGE
+# OVERVIEW PAGE
 # =========================================================
 
 def overview_page():
@@ -756,7 +756,7 @@ def overview_page():
                 st.dataframe(latest.head(6), use_container_width=True, hide_index=True, height=310)
 
 # =========================================================
-# 11. GAME CATALOG PAGE (INFORMASI DARI DATA_GAME)
+# GAME CATALOG PAGE (INFORMASI DARI DATA_GAME)
 # =========================================================
 
 def game_catalog_page():
@@ -849,7 +849,7 @@ def game_catalog_page():
         st.dataframe(display_games, use_container_width=True, hide_index=True)
 
 # =========================================================
-# 12. SENTIMENT ANALYSIS PAGE
+# SENTIMENT ANALYSIS PAGE
 # =========================================================
 
 def sentiment_page():
@@ -943,7 +943,7 @@ def sentiment_page():
         )
 
 # =========================================================
-# 13. GAME COMPARISON PAGE
+# GAME COMPARISON PAGE
 # =========================================================
 
 def comparison_page():
@@ -1011,7 +1011,7 @@ def comparison_page():
         st.dataframe(summary, use_container_width=True, hide_index=True)
 
 # =========================================================
-# 14. REVIEW EXPLORER PAGE
+# REVIEW EXPLORER PAGE
 # =========================================================
 
 def review_explorer_page():
@@ -1114,7 +1114,7 @@ def review_explorer_page():
     )
 
 # =========================================================
-# 15. MAIN APPLICATION
+# MAIN APPLICATION
 # =========================================================
 
 if not st.session_state.logged_in:

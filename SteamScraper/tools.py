@@ -985,7 +985,7 @@ def scraping_page():
                 <b style="color: {C['text']};">ℹ️ Informasi Scraping:</b> &nbsp;
                 App ID: <b>{GAMES[game_name]}</b> &nbsp;•&nbsp;
                 Duplikat ulasan otomatis dilewati &nbsp;•&nbsp;
-                Sentimen otomatis dianalisis & disimpan ke <code>PostgreSQL (Neon)</code>
+                Sentimen otomatis dianalisis & disimpan ke <code>SQLite</code>
             </div>
         """), unsafe_allow_html=True)
 
